@@ -1,0 +1,3 @@
+The wallee Magento 2 extension allows merchants to connect their Magento 2 store to a huge selection of payment service providers via a standardized payment process and API. The extension allows to process payments directly in the store without redirection including the capturing and refunding directly out of the Magento 2 Store.
+
+To learn more about wallee, visit [wallee.com](https://wallee.com/).
